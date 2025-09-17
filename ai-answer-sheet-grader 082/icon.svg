@@ -1,0 +1,11 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="60" fill="#4f46e5"/>
+  <!-- Paper sheet -->
+  <path d="M128 96H336L384 144V416C384 429.255 373.255 440 360 440H128C114.745 440 104 429.255 104 416V120C104 106.745 114.745 96 128 96Z" fill="#ffffff"/>
+  <!-- Checkmark -->
+  <path d="M208 272L256 320L328 224" stroke="#16a34a" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lines on paper -->
+  <line x1="144" y1="192" x2="328" y2="192" stroke="#e2e8f0" stroke-width="16" stroke-linecap="round"/>
+  <line x1="144" y1="368" x2="328" y2="368" stroke="#e2e8f0" stroke-width="16" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "name": "AI Answer Sheet Grader",
+  "description": "An intelligent application for teachers to accurately scan and grade multiple-choice answer sheets using AI. It adapts to various sheet formats without needing predefined templates, offering a flexible and efficient grading solution.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
